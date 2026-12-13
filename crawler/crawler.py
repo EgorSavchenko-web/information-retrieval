@@ -13,7 +13,7 @@ from urllib.robotparser import RobotFileParser
 import requests
 from bs4 import BeautifulSoup
 
-USER_AGENT = "IRHomeworkBot/1.0 ([email omitted])"
+USER_AGENT = "PortfolioCrawler/1.0 (+https://github.com/EgorSavchenko-web/information-retrieval)"
 
 CHUNK_SIZE = 256 * 1024
 
