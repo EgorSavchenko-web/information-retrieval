@@ -1,0 +1,3 @@
+-r requirements.txt
+annoy>=1.17,<2
+hnswlib>=0.8,<1

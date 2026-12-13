@@ -1,0 +1,5 @@
+requests>=2.32,<3
+beautifulsoup4>=4.12,<5
+numpy>=1.26,<3
+scikit-learn>=1.4,<2
+jupyterlab>=4,<5

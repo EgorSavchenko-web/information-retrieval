@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "seed": 1729,
+  "methods": {
+    "brute": {},
+    "kdtree": {
+      "leaf_size": 30
+    },
+    "balltree": {
+      "leaf_size": 30
+    },
+    "annoy": {
+      "n_trees": 20,
+      "search_k": -1
+    },
+    "hnsw": {
+      "M": 16,
+      "ef_construction": 200,
+      "ef_search": 128
+    }
+  }
+}

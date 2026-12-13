@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="sans-serif" fill="#172033">
+<text x="85" y="30" font-size="20">Index fidelity and external query latency</text>
+<path d="M85 505.0H735" stroke="#e2e8f0"/>
+<text x="73" y="510.0" text-anchor="end" font-size="12">0.0</text>
+<text x="85.0" y="530" text-anchor="middle" font-size="12">0</text>
+<path d="M85 417.0H735" stroke="#e2e8f0"/>
+<text x="73" y="422.0" text-anchor="end" font-size="12">0.2</text>
+<text x="215.0" y="530" text-anchor="middle" font-size="12">3.11</text>
+<path d="M85 329.0H735" stroke="#e2e8f0"/>
+<text x="73" y="334.0" text-anchor="end" font-size="12">0.4</text>
+<text x="345.0" y="530" text-anchor="middle" font-size="12">6.21</text>
+<path d="M85 241.0H735" stroke="#e2e8f0"/>
+<text x="73" y="246.0" text-anchor="end" font-size="12">0.6</text>
+<text x="475.0" y="530" text-anchor="middle" font-size="12">9.32</text>
+<path d="M85 153.0H735" stroke="#e2e8f0"/>
+<text x="73" y="158.0" text-anchor="end" font-size="12">0.8</text>
+<text x="605.0" y="530" text-anchor="middle" font-size="12">12.4</text>
+<path d="M85 65.0H735" stroke="#e2e8f0"/>
+<text x="73" y="70.0" text-anchor="end" font-size="12">1.0</text>
+<text x="735.0" y="530" text-anchor="middle" font-size="12">15.5</text>
+<path d="M85 65V505H735" stroke="#334155" fill="none"/>
+<text x="410.0" y="565" text-anchor="middle">p95 single-query RPC latency (ms; includes JSON and IPC)</text>
+<text transform="translate(23,285) rotate(-90)" text-anchor="middle">Recall@k against exact search in the same geometry</text>
+<circle cx="222.14" cy="65.00" r="5" fill="#334155" fill-opacity="0.65" stroke="white"><title>minilm original brute {}: recall=1.0000, p95=3.2771 ms</title></circle>
+<circle cx="254.07" cy="65.00" r="5" fill="#0284c7" fill-opacity="0.65" stroke="white"><title>minilm original kdtree {&#x27;leaf_size&#x27;: 30}: recall=1.0000, p95=4.0400 ms</title></circle>
+<circle cx="170.32" cy="65.00" r="5" fill="#0f766e" fill-opacity="0.65" stroke="white"><title>minilm original balltree {&#x27;leaf_size&#x27;: 30}: recall=1.0000, p95=2.0387 ms</title></circle>
+<circle cx="165.09" cy="65.00" r="5" fill="#ea580c" fill-opacity="0.65" stroke="white"><title>minilm original annoy {&#x27;n_trees&#x27;: 20, &#x27;search_k&#x27;: -1}: recall=1.0000, p95=1.9139 ms</title></circle>
+<circle cx="178.18" cy="65.00" r="5" fill="#9333ea" fill-opacity="0.65" stroke="white"><title>minilm original hnsw {&#x27;M&#x27;: 16, &#x27;ef_construction&#x27;: 100, &#x27;ef_search&#x27;: 100}: recall=1.0000, p95=2.2267 ms</title></circle>
+<circle cx="168.38" cy="65.00" r="5" fill="#ea580c" fill-opacity="0.65" stroke="white"><title>minilm original annoy {&#x27;n_trees&#x27;: 5, &#x27;search_k&#x27;: 64}: recall=1.0000, p95=1.9924 ms</title></circle>
+<circle cx="343.45" cy="65.00" r="5" fill="#ea580c" fill-opacity="0.65" stroke="white"><title>minilm original annoy {&#x27;n_trees&#x27;: 30, &#x27;search_k&#x27;: 1024}: recall=1.0000, p95=6.1758 ms</title></circle>
+<circle cx="275.60" cy="72.33" r="5" fill="#9333ea" fill-opacity="0.65" stroke="white"><title>minilm original hnsw {&#x27;M&#x27;: 8, &#x27;ef_construction&#x27;: 80, &#x27;ef_search&#x27;: 16}: recall=0.9833, p95=4.5544 ms</title></circle>
+<circle cx="168.98" cy="65.00" r="5" fill="#9333ea" fill-opacity="0.65" stroke="white"><title>minilm original hnsw {&#x27;M&#x27;: 16, &#x27;ef_construction&#x27;: 200, &#x27;ef_search&#x27;: 128}: recall=1.0000, p95=2.0067 ms</title></circle>
+<circle cx="192.24" cy="65.00" r="5" fill="#334155" fill-opacity="0.65" stroke="white"><title>minilm pca16 brute {}: recall=1.0000, p95=2.5625 ms</title></circle>
+<circle cx="280.53" cy="65.00" r="5" fill="#0284c7" fill-opacity="0.65" stroke="white"><title>minilm pca16 kdtree {&#x27;leaf_size&#x27;: 30}: recall=1.0000, p95=4.6722 ms</title></circle>
+<circle cx="148.32" cy="65.00" r="5" fill="#0f766e" fill-opacity="0.65" stroke="white"><title>minilm pca16 balltree {&#x27;leaf_size&#x27;: 30}: recall=1.0000, p95=1.5131 ms</title></circle>
+<circle cx="265.93" cy="65.00" r="5" fill="#ea580c" fill-opacity="0.65" stroke="white"><title>minilm pca16 annoy {&#x27;n_trees&#x27;: 20, &#x27;search_k&#x27;: -1}: recall=1.0000, p95=4.3235 ms</title></circle>
+<circle cx="243.04" cy="65.00" r="5" fill="#9333ea" fill-opacity="0.65" stroke="white"><title>minilm pca16 hnsw {&#x27;M&#x27;: 16, &#x27;ef_construction&#x27;: 100, &#x27;ef_search&#x27;: 100}: recall=1.0000, p95=3.7763 ms</title></circle>
+<circle cx="261.52" cy="65.00" r="5" fill="#334155" fill-opacity="0.65" stroke="white"><title>minilm pca32 brute {}: recall=1.0000, p95=4.2181 ms</title></circle>
+<circle cx="287.51" cy="65.00" r="5" fill="#0284c7" fill-opacity="0.65" stroke="white"><title>minilm pca32 kdtree {&#x27;leaf_size&#x27;: 30}: recall=1.0000, p95=4.8390 ms</title></circle>
+<circle cx="171.41" cy="65.00" r="5" fill="#0f766e" fill-opacity="0.65" stroke="white"><title>minilm pca32 balltree {&#x27;leaf_size&#x27;: 30}: recall=1.0000, p95=2.0647 ms</title></circle>
+<circle cx="214.50" cy="79.67" r="5" fill="#ea580c" fill-opacity="0.65" stroke="white"><title>minilm pca32 annoy {&#x27;n_trees&#x27;: 20, &#x27;search_k&#x27;: -1}: recall=0.9667, p95=3.0945 ms</title></circle>
+<circle cx="172.44" cy="65.00" r="5" fill="#9333ea" fill-opacity="0.65" stroke="white"><title>minilm pca32 hnsw {&#x27;M&#x27;: 16, &#x27;ef_construction&#x27;: 100, &#x27;ef_search&#x27;: 100}: recall=1.0000, p95=2.0895 ms</title></circle>
+<circle cx="263.34" cy="65.00" r="5" fill="#334155" fill-opacity="0.65" stroke="white"><title>mpnet original brute {}: recall=1.0000, p95=4.2616 ms</title></circle>
+<circle cx="312.45" cy="65.00" r="5" fill="#0284c7" fill-opacity="0.65" stroke="white"><title>mpnet original kdtree {&#x27;leaf_size&#x27;: 30}: recall=1.0000, p95=5.4351 ms</title></circle>
+<circle cx="339.44" cy="65.00" r="5" fill="#0f766e" fill-opacity="0.65" stroke="white"><title>mpnet original balltree {&#x27;leaf_size&#x27;: 30}: recall=1.0000, p95=6.0799 ms</title></circle>
+<circle cx="272.02" cy="65.00" r="5" fill="#ea580c" fill-opacity="0.65" stroke="white"><title>mpnet original annoy {&#x27;n_trees&#x27;: 20, &#x27;search_k&#x27;: -1}: recall=1.0000, p95=4.4689 ms</title></circle>
+<circle cx="675.91" cy="65.00" r="5" fill="#9333ea" fill-opacity="0.65" stroke="white"><title>mpnet original hnsw {&#x27;M&#x27;: 16, &#x27;ef_construction&#x27;: 100, &#x27;ef_search&#x27;: 100}: recall=1.0000, p95=14.1200 ms</title></circle>
+<circle cx="146.68" cy="65.00" r="5" fill="#334155" fill-opacity="0.65" stroke="white"><title>mpnet pca16 brute {}: recall=1.0000, p95=1.4738 ms</title></circle>
+<circle cx="166.26" cy="65.00" r="5" fill="#0284c7" fill-opacity="0.65" stroke="white"><title>mpnet pca16 kdtree {&#x27;leaf_size&#x27;: 30}: recall=1.0000, p95=1.9418 ms</title></circle>
+<circle cx="212.33" cy="65.00" r="5" fill="#0f766e" fill-opacity="0.65" stroke="white"><title>mpnet pca16 balltree {&#x27;leaf_size&#x27;: 30}: recall=1.0000, p95=3.0427 ms</title></circle>
+<circle cx="145.02" cy="72.33" r="5" fill="#ea580c" fill-opacity="0.65" stroke="white"><title>mpnet pca16 annoy {&#x27;n_trees&#x27;: 20, &#x27;search_k&#x27;: -1}: recall=0.9833, p95=1.4342 ms</title></circle>
+<circle cx="159.11" cy="65.00" r="5" fill="#9333ea" fill-opacity="0.65" stroke="white"><title>mpnet pca16 hnsw {&#x27;M&#x27;: 16, &#x27;ef_construction&#x27;: 100, &#x27;ef_search&#x27;: 100}: recall=1.0000, p95=1.7709 ms</title></circle>
+<circle cx="272.94" cy="65.00" r="5" fill="#334155" fill-opacity="0.65" stroke="white"><title>mpnet pca32 brute {}: recall=1.0000, p95=4.4909 ms</title></circle>
+<circle cx="433.05" cy="65.00" r="5" fill="#0284c7" fill-opacity="0.65" stroke="white"><title>mpnet pca32 kdtree {&#x27;leaf_size&#x27;: 30}: recall=1.0000, p95=8.3168 ms</title></circle>
+<circle cx="113.47" cy="65.00" r="5" fill="#0f766e" fill-opacity="0.65" stroke="white"><title>mpnet pca32 balltree {&#x27;leaf_size&#x27;: 30}: recall=1.0000, p95=0.6803 ms</title></circle>
+<circle cx="157.78" cy="65.00" r="5" fill="#ea580c" fill-opacity="0.65" stroke="white"><title>mpnet pca32 annoy {&#x27;n_trees&#x27;: 20, &#x27;search_k&#x27;: -1}: recall=1.0000, p95=1.7390 ms</title></circle>
+<circle cx="285.70" cy="65.00" r="5" fill="#9333ea" fill-opacity="0.65" stroke="white"><title>mpnet pca32 hnsw {&#x27;M&#x27;: 16, &#x27;ef_construction&#x27;: 100, &#x27;ef_search&#x27;: 100}: recall=1.0000, p95=4.7957 ms</title></circle>
+<circle cx="271.09" cy="65.00" r="5" fill="#334155" fill-opacity="0.65" stroke="white"><title>minilm original brute {}: recall=1.0000, p95=4.4466 ms</title></circle>
+<circle cx="244.73" cy="65.00" r="5" fill="#0284c7" fill-opacity="0.65" stroke="white"><title>minilm original kdtree {&#x27;leaf_size&#x27;: 30}: recall=1.0000, p95=3.8168 ms</title></circle>
+<circle cx="240.28" cy="65.00" r="5" fill="#0f766e" fill-opacity="0.65" stroke="white"><title>minilm original balltree {&#x27;leaf_size&#x27;: 30}: recall=1.0000, p95=3.7105 ms</title></circle>
+<circle cx="224.30" cy="65.00" r="5" fill="#ea580c" fill-opacity="0.65" stroke="white"><title>minilm original annoy {&#x27;n_trees&#x27;: 20, &#x27;search_k&#x27;: -1}: recall=1.0000, p95=3.3287 ms</title></circle>
+<circle cx="579.19" cy="65.00" r="5" fill="#9333ea" fill-opacity="0.65" stroke="white"><title>minilm original hnsw {&#x27;M&#x27;: 16, &#x27;ef_construction&#x27;: 200, &#x27;ef_search&#x27;: 128}: recall=1.0000, p95=11.8090 ms</title></circle>
+<circle cx="182.83" cy="65.00" r="5" fill="#334155" fill-opacity="0.65" stroke="white"><title>minilm pca16 brute {}: recall=1.0000, p95=2.3376 ms</title></circle>
+<circle cx="180.99" cy="65.00" r="5" fill="#0284c7" fill-opacity="0.65" stroke="white"><title>minilm pca16 kdtree {&#x27;leaf_size&#x27;: 30}: recall=1.0000, p95=2.2937 ms</title></circle>
+<circle cx="175.67" cy="65.00" r="5" fill="#0f766e" fill-opacity="0.65" stroke="white"><title>minilm pca16 balltree {&#x27;leaf_size&#x27;: 30}: recall=1.0000, p95=2.1665 ms</title></circle>
+<circle cx="161.52" cy="65.00" r="5" fill="#ea580c" fill-opacity="0.65" stroke="white"><title>minilm pca16 annoy {&#x27;n_trees&#x27;: 20, &#x27;search_k&#x27;: -1}: recall=1.0000, p95=1.8285 ms</title></circle>
+<circle cx="161.88" cy="65.00" r="5" fill="#9333ea" fill-opacity="0.65" stroke="white"><title>minilm pca16 hnsw {&#x27;M&#x27;: 16, &#x27;ef_construction&#x27;: 200, &#x27;ef_search&#x27;: 128}: recall=1.0000, p95=1.8372 ms</title></circle>
+<circle cx="157.68" cy="65.00" r="5" fill="#334155" fill-opacity="0.65" stroke="white"><title>minilm pca32 brute {}: recall=1.0000, p95=1.7367 ms</title></circle>
+<circle cx="188.57" cy="65.00" r="5" fill="#0284c7" fill-opacity="0.65" stroke="white"><title>minilm pca32 kdtree {&#x27;leaf_size&#x27;: 30}: recall=1.0000, p95=2.4748 ms</title></circle>
+<circle cx="179.91" cy="65.00" r="5" fill="#0f766e" fill-opacity="0.65" stroke="white"><title>minilm pca32 balltree {&#x27;leaf_size&#x27;: 30}: recall=1.0000, p95=2.2680 ms</title></circle>
+<circle cx="209.29" cy="71.29" r="5" fill="#ea580c" fill-opacity="0.65" stroke="white"><title>minilm pca32 annoy {&#x27;n_trees&#x27;: 20, &#x27;search_k&#x27;: -1}: recall=0.9857, p95=2.9699 ms</title></circle>
+<circle cx="222.03" cy="65.00" r="5" fill="#9333ea" fill-opacity="0.65" stroke="white"><title>minilm pca32 hnsw {&#x27;M&#x27;: 16, &#x27;ef_construction&#x27;: 200, &#x27;ef_search&#x27;: 128}: recall=1.0000, p95=3.2743 ms</title></circle>
+<circle cx="276.27" cy="65.00" r="5" fill="#334155" fill-opacity="0.65" stroke="white"><title>mpnet original brute {}: recall=1.0000, p95=4.5706 ms</title></circle>
+<circle cx="318.06" cy="65.00" r="5" fill="#0284c7" fill-opacity="0.65" stroke="white"><title>mpnet original kdtree {&#x27;leaf_size&#x27;: 30}: recall=1.0000, p95=5.5690 ms</title></circle>
+<circle cx="336.51" cy="65.00" r="5" fill="#0f766e" fill-opacity="0.65" stroke="white"><title>mpnet original balltree {&#x27;leaf_size&#x27;: 30}: recall=1.0000, p95=6.0100 ms</title></circle>
+<circle cx="316.66" cy="65.00" r="5" fill="#ea580c" fill-opacity="0.65" stroke="white"><title>mpnet original annoy {&#x27;n_trees&#x27;: 20, &#x27;search_k&#x27;: -1}: recall=1.0000, p95=5.5357 ms</title></circle>
+<circle cx="274.37" cy="65.00" r="5" fill="#9333ea" fill-opacity="0.65" stroke="white"><title>mpnet original hnsw {&#x27;M&#x27;: 16, &#x27;ef_construction&#x27;: 200, &#x27;ef_search&#x27;: 128}: recall=1.0000, p95=4.5250 ms</title></circle>
+<circle cx="273.55" cy="65.00" r="5" fill="#334155" fill-opacity="0.65" stroke="white"><title>mpnet pca16 brute {}: recall=1.0000, p95=4.5054 ms</title></circle>
+<circle cx="257.68" cy="65.00" r="5" fill="#0284c7" fill-opacity="0.65" stroke="white"><title>mpnet pca16 kdtree {&#x27;leaf_size&#x27;: 30}: recall=1.0000, p95=4.1262 ms</title></circle>
+<circle cx="145.61" cy="65.00" r="5" fill="#0f766e" fill-opacity="0.65" stroke="white"><title>mpnet pca16 balltree {&#x27;leaf_size&#x27;: 30}: recall=1.0000, p95=1.4484 ms</title></circle>
+<circle cx="171.70" cy="71.29" r="5" fill="#ea580c" fill-opacity="0.65" stroke="white"><title>mpnet pca16 annoy {&#x27;n_trees&#x27;: 20, &#x27;search_k&#x27;: -1}: recall=0.9857, p95=2.0717 ms</title></circle>
+<circle cx="174.15" cy="65.00" r="5" fill="#9333ea" fill-opacity="0.65" stroke="white"><title>mpnet pca16 hnsw {&#x27;M&#x27;: 16, &#x27;ef_construction&#x27;: 200, &#x27;ef_search&#x27;: 128}: recall=1.0000, p95=2.1302 ms</title></circle>
+<circle cx="157.41" cy="65.00" r="5" fill="#334155" fill-opacity="0.65" stroke="white"><title>mpnet pca32 brute {}: recall=1.0000, p95=1.7303 ms</title></circle>
+<circle cx="188.35" cy="65.00" r="5" fill="#0284c7" fill-opacity="0.65" stroke="white"><title>mpnet pca32 kdtree {&#x27;leaf_size&#x27;: 30}: recall=1.0000, p95=2.4696 ms</title></circle>
+<circle cx="161.83" cy="65.00" r="5" fill="#0f766e" fill-opacity="0.65" stroke="white"><title>mpnet pca32 balltree {&#x27;leaf_size&#x27;: 30}: recall=1.0000, p95=1.8360 ms</title></circle>
+<circle cx="170.00" cy="65.00" r="5" fill="#ea580c" fill-opacity="0.65" stroke="white"><title>mpnet pca32 annoy {&#x27;n_trees&#x27;: 20, &#x27;search_k&#x27;: -1}: recall=1.0000, p95=2.0310 ms</title></circle>
+<circle cx="202.27" cy="65.00" r="5" fill="#9333ea" fill-opacity="0.65" stroke="white"><title>mpnet pca32 hnsw {&#x27;M&#x27;: 16, &#x27;ef_construction&#x27;: 200, &#x27;ef_search&#x27;: 128}: recall=1.0000, p95=2.8023 ms</title></circle>
+<circle cx="780" cy="100" r="5" fill="#334155"/><text x="795" y="105" font-size="14">brute</text>
+<circle cx="780" cy="130" r="5" fill="#0284c7"/><text x="795" y="135" font-size="14">kdtree</text>
+<circle cx="780" cy="160" r="5" fill="#0f766e"/><text x="795" y="165" font-size="14">balltree</text>
+<circle cx="780" cy="190" r="5" fill="#ea580c"/><text x="795" y="195" font-size="14">annoy</text>
+<circle cx="780" cy="220" r="5" fill="#9333ea"/><text x="795" y="225" font-size="14">hnsw</text>
+<text x="765" y="290" font-size="12">Hover points for configuration.</text>
+<text x="765" y="312" font-size="12">Overlapping points are expected.</text>
+<text x="85" y="600" font-size="12">Geometric recall is not human relevance. Small pilot timing is dominated by overhead; use larger corpora for scaling claims.</text>
+</g></svg>
